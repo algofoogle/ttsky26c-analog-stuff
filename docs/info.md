@@ -9,12 +9,12 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Custom layout within the 1x1 tile area performs magic.
 
 ## How to test
 
-Explain how to use your project
+Apply power and see the magic happen!
 
 ## External hardware
 
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+An oscilloscope would be handy.

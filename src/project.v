@@ -1,11 +1,21 @@
 /*
- * Copyright (c) 2024 Your Name
+ * Copyright (c) 2026 Anton Maurovic
  * SPDX-License-Identifier: Apache-2.0
  */
 
 `default_nettype none
 
-module tt_um_example (
+//////// !!NOTE!! This isn't the real module.
+// This 1x1 tile is a custom layout, and this file
+// is just included here to keep various scripts happy.
+// The real layout is supplied directly as
+//    ./gds/tt_um_algofoogle_ttsky26c_analog.gds
+// and is generated from
+//    ./magic/tt_um_algofoogle_ttsky26c_analog.mag
+//
+module tt_um_algofoogle_ttsky26c_analog (
+    input  wire       VGND,
+    input  wire       VDPWR,    // 3.3v core power supply
     input  wire [7:0] ui_in,    // Dedicated inputs
     output wire [7:0] uo_out,   // Dedicated outputs
     input  wire [7:0] uio_in,   // IOs: Input path
