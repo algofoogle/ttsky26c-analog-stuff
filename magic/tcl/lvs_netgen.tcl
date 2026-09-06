@@ -13,9 +13,10 @@ if {$project eq "tt_um_algofoogle_ttsky26c_analog"} {
     # # Add GL verilog of digital block(s) (i.e. flat file from LibreLane hardening):
     # readnet verilog ../verilog/gl/digital.pnl.v $schem
 
-    # # Top-level abstract integration verilog, e.g. main project.v, or LVS-tweaked version:
-    # # readnet verilog ../src/LVS-project.v $schem
+    # Top-level abstract integration verilog, e.g. main project.v, or LVS-tweaked version:
+    # readnet verilog ../src/LVS-project.v $schem
     # readnet verilog ../verilog/dv/top.v $schem
+    readnet verilog ../src/project.v $schem
 
     lvs "$layout $project" "$schem $project" \
         $::env(PDK_ROOT)/$::env(PDK)/libs.tech/netgen/$::env(PDK)_setup.tcl \

@@ -12,7 +12,7 @@ It uses the regular 1x1 digital-only template (i.e. no analog pins, only the usu
 
 The script [`magic/make_1x1_tile_mag.sh`](./magic/make_1x1_tile_mag.sh) generated `tt_um_algofoogle_ttsky26c_analog.mag` from the `tt_block_1x1_pg.def` template (original [here](https://github.com/TinyTapeout/tt-support-tools/blob/main/tech/sky130A/def/tt_block_1x1_pg.def)).
 
-Actual GDS files where created by running:
+Actual GDS file was created by running:
 
 ```bash
 cd magic

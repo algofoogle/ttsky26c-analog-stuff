@@ -5,6 +5,10 @@
 
 `default_nettype none
 
+(* blackbox *) (* keep *)
+module coming_soon ();
+endmodule
+
 //////// !!NOTE!! This isn't the real module.
 // This 1x1 tile is a custom layout, and this file
 // is just included here to keep various scripts happy.
@@ -26,12 +30,38 @@ module tt_um_algofoogle_ttsky26c_analog (
     input  wire       rst_n     // reset_n - low to reset
 );
 
+  (* keep *)
+  coming_soon coming_soon_0();
+
   // All output pins must be assigned. If not used, assign to 0.
-  assign uo_out  = ui_in + uio_in;  // Example: ou_out is the sum of ui_in and uio_in
-  assign uio_out = 0;
-  assign uio_oe  = 0;
+  assign uo_out[7]  = VGND;
+  assign uo_out[6]  = VGND;
+  assign uo_out[5]  = VGND;
+  assign uo_out[4]  = VGND;
+  assign uo_out[3]  = VGND;
+  assign uo_out[2]  = VGND;
+  assign uo_out[1]  = VGND;
+  assign uo_out[0]  = VGND;
+
+  assign uio_out[7] = VGND;
+  assign uio_out[6] = VGND;
+  assign uio_out[5] = VGND;
+  assign uio_out[4] = VGND;
+  assign uio_out[3] = VGND;
+  assign uio_out[2] = VGND;
+  assign uio_out[1] = VGND;
+  assign uio_out[0] = VGND;
+
+  assign uio_oe[7]  = VGND;
+  assign uio_oe[6]  = VGND;
+  assign uio_oe[5]  = VGND;
+  assign uio_oe[4]  = VGND;
+  assign uio_oe[3]  = VGND;
+  assign uio_oe[2]  = VGND;
+  assign uio_oe[1]  = VGND;
+  assign uio_oe[0]  = VGND;
 
   // List all unused inputs to prevent warnings
-  wire _unused = &{ena, clk, rst_n, 1'b0};
+  wire _unused = &{ena, clk, rst_n, ui_in, uio_in, 1'b0};
 
 endmodule

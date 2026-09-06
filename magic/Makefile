@@ -41,7 +41,7 @@ lvs: lvs.report
 		exit 0; \
 	else \
 		echo "LVS FAIL: match=$$match properties=$$propOk port=$$port"; \
-		exit 1; \List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+		exit 1; \
 	fi'
 
 update_gds:
