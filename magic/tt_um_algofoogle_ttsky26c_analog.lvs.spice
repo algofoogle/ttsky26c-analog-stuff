@@ -381,29 +381,29 @@ Xxrbuffp VPWR VPWR xrbuffp/A osc_out VGND VGND roinv
 + uio_out[4] uio_out[5] uio_out[6] uio_out[7] uo_out[0] uo_out[1] uo_out[2] uo_out[3]
 + uo_out[4] uo_out[5] uo_out[6] uo_out[7] VDPWR VGND
 Xdac dac/Vbias uio_in[0] uio_in[1] uio_in[2] uio_in[3] uio_in[4] uio_in[5] uio_in[6]
-+ uio_in[7] ui_in[5] ui_in[6] ui_in[7] VDPWR dac/Iout VGND csdac255
-Xringosc_0 dac/Iout uo_out[6] VDPWR VGND uo_out[7] ringosc
-R0 VGND uio_oe[0] 0.000000
-R1 VGND uio_out[3] 0.000000
-R2 VDPWR uo_out[5] 0.000000
-R3 VGND uio_out[2] 0.000000
-R4 VDPWR uo_out[4] 0.000000
-R5 VGND uio_out[1] 0.000000
-R6 VDPWR uo_out[3] 0.000000
-R7 VGND uio_out[0] 0.000000
-R8 VDPWR uo_out[2] 0.000000
-R9 VGND uio_oe[7] 0.000000
-R10 VDPWR uo_out[0] 0.000000
-R11 VDPWR uo_out[1] 0.000000
-R12 VGND uio_oe[5] 0.000000
-R13 VGND uio_oe[6] 0.000000
-R14 VGND uio_oe[4] 0.000000
-R15 VGND uio_out[7] 0.000000
-R16 VGND uio_out[6] 0.000000
-R17 VGND uio_oe[3] 0.000000
-R18 VGND uio_oe[2] 0.000000
-R19 VGND uio_out[5] 0.000000
-R20 VGND uio_oe[1] 0.000000
-R21 VGND uio_out[4] 0.000000
++ uio_in[7] ui_in[5] ui_in[6] ui_in[7] uo_out[0] dac/Iout uio_oe[0] csdac255
+Xringosc_0 dac/Iout uo_out[6] uo_out[0] uio_oe[0] uo_out[7] ringosc
+R0 uio_oe[0] VGND 0.000000
+R1 uio_oe[0] uio_oe[5] 0.000000
+R2 uo_out[0] uo_out[1] 0.000000
+R3 uio_oe[0] uio_oe[6] 0.000000
+R4 uo_out[0] uo_out[2] 0.000000
+R5 uio_oe[0] uio_oe[7] 0.000000
+R6 uo_out[0] uo_out[3] 0.000000
+R7 uio_oe[0] uio_out[0] 0.000000
+R8 uo_out[0] uo_out[4] 0.000000
+R9 uio_oe[0] uio_out[1] 0.000000
+R10 uo_out[0] VDPWR 0.000000
+R11 uo_out[0] uo_out[5] 0.000000
+R12 uio_oe[0] uio_out[3] 0.000000
+R13 uio_oe[0] uio_out[2] 0.000000
+R14 uio_oe[0] uio_out[4] 0.000000
+R15 uio_oe[0] uio_oe[1] 0.000000
+R16 uio_oe[0] uio_oe[2] 0.000000
+R17 uio_oe[0] uio_out[5] 0.000000
+R18 uio_oe[0] uio_out[6] 0.000000
+R19 uio_oe[0] uio_oe[3] 0.000000
+R20 uio_oe[0] uio_out[7] 0.000000
+R21 uio_oe[0] uio_oe[4] 0.000000
 .ends
 

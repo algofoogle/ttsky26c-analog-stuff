@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1788786393
+timestamp 1788806014
 << nwell >>
 rect 0 0 2074 574
 << pwell >>
@@ -333,7 +333,7 @@ rect 1864 80 2076 120
 rect 2070 70 2076 80
 rect 2128 70 2134 130
 use sky130_fd_pr__nfet_g5v0d10v5_MBEGV2  Mmirror
-timestamp 1788785063
+timestamp 1788806014
 transform 0 1 3013 -1 0 281
 box -280 -808 280 808
 << labels >>

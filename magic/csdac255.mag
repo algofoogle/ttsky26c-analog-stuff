@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1788788561
+timestamp 1788806014
 << metal1 >>
 rect 7490 11384 7530 11424
 rect 7572 11384 7612 11424
@@ -361,27 +361,27 @@ rect -758 760 370 810
 rect -1732 460 202 700
 rect 13022 0 13422 400
 use sky130_fd_pr__cap_mim_m3_1_69N7SA  sky130_fd_pr__cap_mim_m3_1_69N7SA_0
-timestamp 1788784232
+timestamp 1788806014
 transform 0 -1 12580 1 0 10310
 box -716 -1440 716 1440
 use vbias050  vbias050[0]
-timestamp 1788786393
+timestamp 1788806014
 transform 1 0 -1412 0 1 10164
 box 0 0 4130 574
 use vbias050  vbias050[1]
-timestamp 1788786393
+timestamp 1788806014
 transform 1 0 -1412 0 -1 10164
 box 0 0 4130 574
 use array255x  XA
-timestamp 1762784779
+timestamp 1788806014
 transform 1 0 60 0 1 1046
 box -60 -1046 14768 8182
 use thermo15c  XThC
-timestamp 1788784232
+timestamp 1788806014
 transform 1 0 3900 0 1 16934
 box -1016 -7430 7240 -5510
 use thermo15  XThR
-timestamp 1788784232
+timestamp 1788806014
 transform 1 0 -1114 0 1 8236
 box -1016 -7616 1090 640
 << labels >>
