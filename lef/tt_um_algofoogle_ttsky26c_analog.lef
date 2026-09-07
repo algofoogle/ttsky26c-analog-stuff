@@ -427,14 +427,15 @@ MACRO tt_um_algofoogle_ttsky26c_analog
     END
   END VGND
   PIN VDPWR
-    ANTENNAGATEAREA 21.600000 ;
-    ANTENNADIFFAREA 200.504898 ;
+    DIRECTION INOUT ;
+    USE POWER ;
     PORT
       LAYER met4 ;
         RECT 124.650 0.950 125.850 106.500 ;
     END
   END VDPWR
   PIN VGND
+    DIRECTION INOUT ;
     USE GROUND ;
     PORT
       LAYER met4 ;

@@ -434,9 +434,9 @@ port 43 nsew power bidirectional
 flabel metal4 820 1000 1420 21300 0 FreeSans 4000 90 0 0 VGND
 port 44 nsew ground bidirectional
 flabel metal4 24930 190 25170 21300 0 FreeSans 1600 90 0 0 VDPWR
-port 45 nsew
+port 45 nsew power bidirectional
 flabel metal4 24630 190 24870 20950 0 FreeSans 1600 90 0 0 VGND
-port 46 nsew
+port 46 nsew ground bidirectional
 << properties >>
 string FIXED_BBOX 0 0 32200 22304
 << end >>
