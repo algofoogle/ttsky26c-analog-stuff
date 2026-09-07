@@ -1,0 +1,121 @@
+magic
+tech sky130A
+timestamp 1788799646
+<< nwell >>
+rect -110 155 230 550
+<< pwell >>
+rect -110 -85 230 155
+<< nmos >>
+rect 10 70 110 85
+<< pmos >>
+rect 30 230 80 430
+<< ndiff >>
+rect 10 115 110 120
+rect 10 95 35 115
+rect 75 95 110 115
+rect 10 85 110 95
+rect 10 55 110 70
+rect 10 35 35 55
+rect 75 35 110 55
+rect 10 30 110 35
+<< pdiff >>
+rect 30 475 80 485
+rect 30 445 35 475
+rect 75 445 80 475
+rect 30 430 80 445
+rect 30 215 80 230
+rect 30 185 35 215
+rect 75 185 80 215
+rect 30 175 80 185
+<< ndiffc >>
+rect 35 95 75 115
+rect 35 35 75 55
+<< pdiffc >>
+rect 35 445 75 475
+rect 35 185 75 215
+<< psubdiff >>
+rect -50 -27 0 -15
+rect -50 -53 -38 -27
+rect -12 -53 0 -27
+rect -50 -65 0 -53
+<< nsubdiff >>
+rect -50 518 0 530
+rect -50 492 -38 518
+rect -12 492 0 518
+rect -50 480 0 492
+<< psubdiffcont >>
+rect -38 -53 -12 -27
+<< nsubdiffcont >>
+rect -38 492 -12 518
+<< poly >>
+rect -40 420 30 430
+rect -40 80 -35 420
+rect -10 230 30 420
+rect 80 230 155 430
+rect -10 85 0 230
+rect 120 85 155 230
+rect -10 80 10 85
+rect -40 70 10 80
+rect 110 70 155 85
+<< polycont >>
+rect -35 80 -10 420
+<< locali >>
+rect -50 518 0 610
+rect -50 492 -38 518
+rect -12 492 0 518
+rect -50 480 0 492
+rect 30 475 80 610
+rect 30 445 35 475
+rect 75 445 80 475
+rect 30 435 80 445
+rect -40 420 0 430
+rect -40 180 -35 420
+rect -110 130 -35 180
+rect -40 80 -35 130
+rect -10 80 0 420
+rect 30 215 80 225
+rect 30 185 35 215
+rect 75 185 80 215
+rect 30 180 80 185
+rect 30 130 230 180
+rect 30 115 80 130
+rect 30 95 35 115
+rect 75 95 80 115
+rect 30 85 80 95
+rect -40 70 0 80
+rect 30 55 80 65
+rect 30 50 35 55
+rect 10 40 35 50
+rect 75 50 80 55
+rect 75 40 110 50
+rect 10 15 20 40
+rect 100 15 110 40
+rect 10 5 110 15
+rect -50 -27 0 -15
+rect -50 -53 -38 -27
+rect -12 -53 0 -27
+rect -50 -115 0 -53
+<< viali >>
+rect 20 35 35 40
+rect 35 35 75 40
+rect 75 35 100 40
+rect 20 15 100 35
+<< metal1 >>
+rect -110 40 230 50
+rect -110 15 20 40
+rect 100 15 230 40
+rect -110 5 230 15
+<< labels >>
+flabel locali -50 560 0 610 0 FreeSans 120 0 0 0 VPB
+port 4 nsew
+flabel locali 30 560 80 610 0 FreeSans 120 0 0 0 VPWR
+port 5 nsew
+flabel locali -110 130 -70 180 0 FreeSans 120 0 0 0 A
+port 6 nsew
+flabel locali 190 130 230 180 0 FreeSans 120 0 0 0 Y
+port 7 nsew
+flabel metal1 -110 5 230 50 0 FreeSans 120 0 0 0 VGND
+port 8 nsew
+flabel locali -50 -115 0 -65 0 FreeSans 120 0 0 0 VNB
+port 9 nsew
+<< end >>

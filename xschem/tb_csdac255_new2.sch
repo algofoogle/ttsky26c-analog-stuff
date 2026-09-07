@@ -46,10 +46,10 @@ vbias
 \\"VIsink mA;i(visink) 1000 *\\""
 y1=-0.32528598
 y2=4.2604608
-x1=-5.8707878e-07
-x2=1.1250295e-05
+x1=1e-12
+x2=1.1e-05
 hilight_wave=-1
-dataset=2
+dataset=5
 vlegend=1}
 B 2 640 20 2140 910 {flags=graph,unlocked
 ypos1=0
@@ -148,10 +148,6 @@ N 500 -540 560 -540 {lab=#net3
 }
 N 60 -670 90 -670 {lab=Iout
 }
-N 140 -520 140 -500 {lab=#net4}
-N 140 -500 180 -500 {lab=#net4}
-N 140 -400 140 -380 {lab=GND}
-N 140 -400 180 -400 {lab=GND}
 N 280 -640 300 -640 {lab=Vout}
 N 150 -670 200 -670 {lab=Isink}
 N 200 -700 200 -670 {lab=Isink}
@@ -356,8 +352,8 @@ m=1
 C {ringosc.sym} 160 -450 0 0 {name=xro}
 C {lab_pin.sym} 50 -450 0 0 {name=p2 sig_type=std_logic lab=Isink
 }
-C {lab_pin.sym} 140 -580 0 1 {name=p6 sig_type=std_logic lab=VPWR}
-C {vsource.sym} 140 -550 0 0 {name=VIro value=0 savecurrent=false}
+C {lab_pin.sym} 160 -560 0 1 {name=p6 sig_type=std_logic lab=VPWR}
+C {vsource.sym} 160 -530 0 0 {name=VIro value=0 savecurrent=false}
 C {vsource.sym} 120 -670 1 0 {name=VIsink value=0 savecurrent=false
 }
 C {lab_pin.sym} 300 -700 2 0 {name=p9 sig_type=std_logic lab=Isink
@@ -403,7 +399,7 @@ device=resistor
 m=1
 }
 C {devices/gnd.sym} 220 -80 0 0 {name=l7 lab=GND}
-C {devices/gnd.sym} 140 -380 0 0 {name=l6 lab=GND}
+C {devices/gnd.sym} 160 -400 0 0 {name=l6 lab=GND}
 C {lab_pin.sym} 270 -450 0 1 {name=p4 sig_type=std_logic lab=osc_out_buf}
 C {lab_pin.sym} 270 -430 0 1 {name=p5 sig_type=std_logic lab=osc_out_raw}
 C {lab_pin.sym} 220 -240 0 1 {name=p8 sig_type=std_logic lab=osc_out_raw}

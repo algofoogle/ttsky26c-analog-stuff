@@ -8,8 +8,9 @@ if {$project eq "tt_um_algofoogle_ttsky26c_analog"} {
 
     # --- Add netlists that contribute to the overall schematics of the design ---
 
-    # # Add spice files of any analog block(s), e.g:
-    # readnet spice ../xschem/simulation/vco_combo.spice $schem_netlist_file_handle
+    # Add spice files of any analog block(s), e.g:
+    readnet spice ../xschem/simulation/ringosc.spice $schem_netlist_file_handle
+    readnet spice ../xschem/simulation/csdac255.spice $schem_netlist_file_handle
 
     # # Add GL verilog of digital block(s) (i.e. flat file from LibreLane hardening):
     # readnet verilog ../verilog/gl/digital.pnl.v $schem_netlist_file_handle

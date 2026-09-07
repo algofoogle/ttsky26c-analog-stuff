@@ -1,0 +1,38 @@
+** sch_path: /home/anton/projects/ttsky26c-analog-stuff/xschem/ringosc.sch
+.subckt ringosc VPWR VGND osc_out Isink raw
+*.PININFO VPWR:B VGND:B osc_out:O Isink:B raw:O
+xr[20] VPWR Isink VPWR VGND raw ring[19] roinv
+xr[19] VPWR Isink VPWR VGND ring[19] ring[18] roinv
+xr[18] VPWR Isink VPWR VGND ring[18] ring[17] roinv
+xr[17] VPWR Isink VPWR VGND ring[17] ring[16] roinv
+xr[16] VPWR Isink VPWR VGND ring[16] ring[15] roinv
+xr[15] VPWR Isink VPWR VGND ring[15] ring[14] roinv
+xr[14] VPWR Isink VPWR VGND ring[14] ring[13] roinv
+xr[13] VPWR Isink VPWR VGND ring[13] ring[12] roinv
+xr[12] VPWR Isink VPWR VGND ring[12] ring[11] roinv
+xr[11] VPWR Isink VPWR VGND ring[11] ring[10] roinv
+xr[10] VPWR Isink VPWR VGND ring[10] ring[9] roinv
+xr[9] VPWR Isink VPWR VGND ring[9] ring[8] roinv
+xr[8] VPWR Isink VPWR VGND ring[8] ring[7] roinv
+xr[7] VPWR Isink VPWR VGND ring[7] ring[6] roinv
+xr[6] VPWR Isink VPWR VGND ring[6] ring[5] roinv
+xr[5] VPWR Isink VPWR VGND ring[5] ring[4] roinv
+xr[4] VPWR Isink VPWR VGND ring[4] ring[3] roinv
+xr[3] VPWR Isink VPWR VGND ring[3] ring[2] roinv
+xr[2] VPWR Isink VPWR VGND ring[2] ring[1] roinv
+xr[1] VPWR Isink VPWR VGND ring[1] ring[0] roinv
+xr[0] VPWR Isink VPWR VGND ring[0] raw roinv
+xrbuffn VPWR VGND VPWR VGND net1 raw roinv
+xrbuffp VPWR VGND VPWR VGND osc_out net1 roinv
+.ends
+
+* expanding   symbol:  roinv.sym # of pins=6
+** sym_path: /home/anton/projects/ttsky26c-analog-stuff/xschem/roinv.sym
+** sch_path: /home/anton/projects/ttsky26c-analog-stuff/xschem/roinv.sch
+.subckt roinv VPWR VGND VPB VNB Y A
+*.PININFO VPWR:B A:I Y:O VGND:B VPB:B VNB:B
+XM3 Y A VGND VNB sky130_fd_pr__nfet_01v8 L=0.15 W=1.0 nf=1 ad=0.29 as=0.29 pd=2.58 ps=2.58 nrd=0.29 nrs=0.29 sa=0 sb=0 sd=0 mult=1
+XM4 Y A VPWR VPB sky130_fd_pr__pfet_01v8 L=2.0 W=0.5 nf=1 ad=0.145 as=0.145 pd=1.58 ps=1.58 nrd=0.58 nrs=0.58 sa=0 sb=0 sd=0
++ mult=1
+.ends
+
