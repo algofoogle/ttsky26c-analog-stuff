@@ -1,7 +1,7 @@
 magic
 tech sky130A
 magscale 1 2
-timestamp 1788806167
+timestamp 1788806800
 << metal1 >>
 rect 19372 22028 19452 22036
 rect 14930 21830 15070 21850
@@ -487,7 +487,7 @@ timestamp 1788806014
 transform 0 1 13844 -1 0 19224
 box -2130 0 14828 11424
 use olaf  olaf_0
-timestamp 1788806014
+timestamp 1788806763
 transform 1 0 2240 0 1 1790
 box 60 60 10260 16800
 use ringosc  ringosc_0
