@@ -5,6 +5,8 @@ V {}
 S {}
 F {}
 E {}
+T {PFET deliberately weak to
+help NFET pulling down} 280 -370 0 0 0.2 0.2 {}
 N 210 -290 210 -200 {lab=Y}
 N 170 -320 170 -170 {lab=A}
 N 70 -250 170 -250 {lab=A}
