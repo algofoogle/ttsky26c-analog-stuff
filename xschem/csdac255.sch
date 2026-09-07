@@ -20,15 +20,15 @@ N 660 -420 660 -380 {lab=THERMO_ROWn[14:0]}
 N 510 -260 660 -260 {lab=THERMO_COLn[14:0]}
 N 300 -80 360 -80 {lab=Vbias}
 N 300 -80 300 -40 {lab=Vbias}
-N 420 -80 880 -80 {lab=#net1}
-N 880 -340 880 -80 {lab=#net1}
+N 420 -80 880 -80 {lab=Vbias}
+N 880 -340 880 -80 {lab=Vbias}
 N 660 -260 660 -220 {lab=THERMO_COLn[14:0]}
 N 660 -260 840 -260 {lab=THERMO_COLn[14:0]}
 N 840 -360 880 -360 {lab=THERMO_COLn[14:0]}
 N 840 -360 840 -260 {lab=THERMO_COLn[14:0]}
 N 660 -380 880 -380 {lab=THERMO_ROWn[14:0]}
 N 510 -380 660 -380 {lab=THERMO_ROWn[14:0]}
-N 660 -320 880 -320 {lab=#net1}
+N 660 -320 880 -320 {lab=Vbias}
 N 360 -80 360 -10 {lab=Vbias}
 N 360 -10 390 -10 {lab=Vbias}
 C {thermo15.sym} 360 -420 0 0 {name=XThR}
@@ -62,7 +62,7 @@ value=0.334f
 footprint=1206
 device="ceramic capacitor"
 lvs_ignore=open}
-C {vbias085.sym} 200 -100 0 0 {name=XVB[1:0]}
+C {vbias050.sym} 200 -100 0 0 {name=XVB[1:0]}
 C {opin.sym} 100 -220 0 0 {name=p22 lab=Vbias}
 C {res.sym} 390 -80 1 0 {name=R1
 value=10
@@ -79,5 +79,5 @@ device=resistor
 m=1
 lvs_ignore=short}
 C {lab_pin.sym} 300 -120 0 1 {name=p2 sig_type=std_logic lab=VbPWR}
-C {sky130_fd_pr/cap_mim_m3_1.sym} 390 20 0 0 {name=C1 model=cap_mim_m3_1 W=14 L=5 MF=1 spiceprefix=X}
+C {sky130_fd_pr/cap_mim_m3_1.sym} 390 20 0 0 {name=C1 model=cap_mim_m3_1 W=5 L=14 MF=1 spiceprefix=X}
 C {lab_pin.sym} 390 50 0 1 {name=p8 sig_type=std_logic lab=VGND}

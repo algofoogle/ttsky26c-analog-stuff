@@ -101,7 +101,7 @@ descr="load waves"
 tclcommand="xschem raw_read $netlist_dir/tb_vbias.raw tran"
 }
 C {lab_pin.sym} 630 -140 0 0 {name=p8 sig_type=std_logic lab=bias[2:0]}
-C {vbias085.sym} 730 -120 0 0 {name=XVB2p5[7:0]}
+C {vbias050.sym} 730 -120 0 0 {name=XVB2p5[7:0]}
 C {lab_pin.sym} 830 -140 0 1 {name=p9 sig_type=std_logic lab=VPWR2}
 C {lab_pin.sym} 830 -120 0 1 {name=p11 sig_type=std_logic lab=VGND}
 C {res.sym} 860 -50 0 0 {name=R2

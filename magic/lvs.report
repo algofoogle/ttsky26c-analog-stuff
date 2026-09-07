@@ -1,0 +1,501 @@
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__nfet_g5v0d10v5 and Circuit 2 cell sky130_fd_pr__nfet_g5v0d10v5 are black boxes.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_g5v0d10v5    |Circuit 2: sky130_fd_pr__nfet_g5v0d10v5    
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_g5v0d10v5 and sky130_fd_pr__nfet_g5v0d10v5 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8 and Circuit 2 cell sky130_fd_pr__pfet_01v8 are black boxes.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8         |Circuit 2: sky130_fd_pr__pfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8 and sky130_fd_pr__pfet_01v8 are equivalent.
+
+Subcircuit summary:
+Circuit 1: icell                           |Circuit 2: icell                           
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (3)                |sky130_fd_pr__nfet_01v8 (3)                
+sky130_fd_pr__nfet_g5v0d10v5 (2)           |sky130_fd_pr__nfet_g5v0d10v5 (2)           
+sky130_fd_pr__pfet_01v8 (3)                |sky130_fd_pr__pfet_01v8 (3)                
+Number of devices: 8                       |Number of devices: 8                       
+Number of nets: 11                         |Number of nets: 11                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: icell                           |Circuit 2: icell                           
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+Vbias                                      |Vbias                                      
+Iout                                       |Iout                                       
+VGND                                       |VGND                                       
+Sn                                         |Sn                                         
+Cn                                         |Cn                                         
+Rn                                         |Rn                                         
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes icell and icell are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8_hvt and Circuit 2 cell sky130_fd_pr__pfet_01v8_hvt are black boxes.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8_hvt     |Circuit 2: sky130_fd_pr__pfet_01v8_hvt     
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8_hvt and sky130_fd_pr__pfet_01v8_hvt are equivalent.
+
+Class sky130_fd_sc_hd__nand2_4 (0):  Merged 12 parallel devices.
+Class sky130_fd_sc_hd__nand2_4 (1):  Merged 12 parallel devices.
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__nand2_4        |Circuit 2: sky130_fd_sc_hd__nand2_4        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (8->2)             |sky130_fd_pr__nfet_01v8 (8->2)             
+sky130_fd_pr__pfet_01v8_hvt (8->2)         |sky130_fd_pr__pfet_01v8_hvt (8->2)         
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nand2_4        |Circuit 2: sky130_fd_sc_hd__nand2_4        
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+Y                                          |Y                                          
+A                                          |A                                          
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+B                                          |B                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nand2_4 and sky130_fd_sc_hd__nand2_4 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__inv_1          |Circuit 2: sky130_fd_sc_hd__inv_1          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8 (1)                |sky130_fd_pr__nfet_01v8 (1)                
+sky130_fd_pr__pfet_01v8_hvt (1)            |sky130_fd_pr__pfet_01v8_hvt (1)            
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__inv_1          |Circuit 2: sky130_fd_sc_hd__inv_1          
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+A                                          |A                                          
+Y                                          |Y                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__inv_1 and sky130_fd_sc_hd__inv_1 are equivalent.
+
+Class sky130_fd_sc_hd__nor2_4 (0):  Merged 12 parallel devices.
+Class sky130_fd_sc_hd__nor2_4 (1):  Merged 12 parallel devices.
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__nor2_4         |Circuit 2: sky130_fd_sc_hd__nor2_4         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (8->2)         |sky130_fd_pr__pfet_01v8_hvt (8->2)         
+sky130_fd_pr__nfet_01v8 (8->2)             |sky130_fd_pr__nfet_01v8 (8->2)             
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nor2_4         |Circuit 2: sky130_fd_sc_hd__nor2_4         
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+B                                          |B                                          
+VPB                                        |VPB                                        
+A                                          |A                                          
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nor2_4 and sky130_fd_sc_hd__nor2_4 are equivalent.
+
+Class sky130_fd_sc_hd__inv_2 (0):  Merged 2 parallel devices.
+Class sky130_fd_sc_hd__inv_2 (1):  Merged 2 parallel devices.
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__inv_2          |Circuit 2: sky130_fd_sc_hd__inv_2          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2->1)         |sky130_fd_pr__pfet_01v8_hvt (2->1)         
+sky130_fd_pr__nfet_01v8 (2->1)             |sky130_fd_pr__nfet_01v8 (2->1)             
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__inv_2          |Circuit 2: sky130_fd_sc_hd__inv_2          
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+Y                                          |Y                                          
+A                                          |A                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__inv_2 and sky130_fd_sc_hd__inv_2 are equivalent.
+
+Class sky130_fd_sc_hd__inv_4 (0):  Merged 6 parallel devices.
+Class sky130_fd_sc_hd__inv_4 (1):  Merged 6 parallel devices.
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__inv_4          |Circuit 2: sky130_fd_sc_hd__inv_4          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (4->1)         |sky130_fd_pr__pfet_01v8_hvt (4->1)         
+sky130_fd_pr__nfet_01v8 (4->1)             |sky130_fd_pr__nfet_01v8 (4->1)             
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__inv_4          |Circuit 2: sky130_fd_sc_hd__inv_4          
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__inv_4 and sky130_fd_sc_hd__inv_4 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__nand2_1        |Circuit 2: sky130_fd_sc_hd__nand2_1        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nand2_1        |Circuit 2: sky130_fd_sc_hd__nand2_1        
+-------------------------------------------|-------------------------------------------
+VGND                                       |VGND                                       
+Y                                          |Y                                          
+A                                          |A                                          
+VPWR                                       |VPWR                                       
+VPB                                        |VPB                                        
+B                                          |B                                          
+VNB                                        |VNB                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nand2_1 and sky130_fd_sc_hd__nand2_1 are equivalent.
+
+Subcircuit summary:
+Circuit 1: sky130_fd_sc_hd__nor2_1         |Circuit 2: sky130_fd_sc_hd__nor2_1         
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_hvt (2)            |sky130_fd_pr__pfet_01v8_hvt (2)            
+sky130_fd_pr__nfet_01v8 (2)                |sky130_fd_pr__nfet_01v8 (2)                
+Number of devices: 4                       |Number of devices: 4                       
+Number of nets: 8                          |Number of nets: 8                          
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__nor2_1         |Circuit 2: sky130_fd_sc_hd__nor2_1         
+-------------------------------------------|-------------------------------------------
+Y                                          |Y                                          
+A                                          |A                                          
+VPB                                        |VPB                                        
+VGND                                       |VGND                                       
+VNB                                        |VNB                                        
+B                                          |B                                          
+VPWR                                       |VPWR                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__nor2_1 and sky130_fd_sc_hd__nor2_1 are equivalent.
+Flattening unmatched subcell icellwrap in circuit row15x (0)(15 instances)
+Flattening unmatched subcell icellwrapdummy in circuit row15x (0)(2 instances)
+Flattening unmatched subcell icellwrapfinal in circuit row15x (0)(1 instance)
+
+Subcircuit summary:
+Circuit 1: row15x                          |Circuit 2: row15x                          
+-------------------------------------------|-------------------------------------------
+icell (18)                                 |icell (18)                                 
+Number of devices: 18                      |Number of devices: 18                      
+Number of nets: 38 **Mismatch**            |Number of nets: 23 **Mismatch**            
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: row15x                          |Circuit 2: row15x                          
+
+---------------------------------------------------------------------------------------
+Net: Vbias                                 |Net: Vbias                                 
+  icell/Vbias = 1                          |  icell/Vbias = 16                         
+                                           |                                           
+Net: XIC[13]/Vbias                         |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC[12]/Vbias                         |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC[11]/Vbias                         |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC[10]/Vbias                         |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC[9]/Vbias                          |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC[8]/Vbias                          |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC[7]/Vbias                          |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC[6]/Vbias                          |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC[5]/Vbias                          |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC[4]/Vbias                          |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC[3]/Vbias                          |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC[2]/Vbias                          |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC[1]/Vbias                          |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC[14]/Vbias                         |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+                                           |                                           
+Net: XIC_15/Vbias                          |(no matching net)                          
+  icell/Vbias = 1                          |                                           
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits row15x row15x
+
+Circuit 1 cell sky130_fd_pr__cap_mim_m3_1 and Circuit 2 cell sky130_fd_pr__cap_mim_m3_1 are black boxes.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__cap_mim_m3_1      |Circuit 2: sky130_fd_pr__cap_mim_m3_1      
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__cap_mim_m3_1 and sky130_fd_pr__cap_mim_m3_1 are equivalent.
+Flattening unmatched subcell sky130_fd_pr__nfet_g5v0d10v5_MBEGV2 in circuit vbias050 (0)(1 instance)
+
+Subcircuit summary:
+Circuit 1: vbias050                        |Circuit 2: vbias050                        
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_g5v0d10v5 (1)           |sky130_fd_pr__nfet_g5v0d10v5 (1)           
+sky130_fd_pr__nfet_01v8 (1)                |sky130_fd_pr__nfet_01v8 (1)                
+sky130_fd_pr__pfet_01v8 (4)                |sky130_fd_pr__pfet_01v8 (4)                
+Number of devices: 6                       |Number of devices: 6                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: vbias050                        |Circuit 2: vbias050                        
+-------------------------------------------|-------------------------------------------
+bias[2]                                    |bias[2]                                    
+bias[1]                                    |bias[1]                                    
+bias[0]                                    |bias[0]                                    
+Vbias                                      |Vbias                                      
+VPWR                                       |VPWR                                       
+VGND                                       |VGND                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes vbias050 and vbias050 are equivalent.
+
+Subcircuit summary:
+Circuit 1: array255x                       |Circuit 2: array255x                       
+-------------------------------------------|-------------------------------------------
+icell (288)                                |icell (288)                                
+Number of devices: 288                     |Number of devices: 288                     
+Number of nets: 66                         |Number of nets: 66                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 2 symmetries.
+
+Subcircuit pins:
+Circuit 1: array255x                       |Circuit 2: array255x                       
+-------------------------------------------|-------------------------------------------
+VPWR                                       |VPWR                                       
+Rn[14]                                     |Rn[14]                                     
+Rn[1]                                      |Rn[1]                                      
+Rn[12]                                     |Rn[12]                                     
+Rn[3]                                      |Rn[3]                                      
+Rn[10]                                     |Rn[10]                                     
+Rn[5]                                      |Rn[5]                                      
+Rn[8]                                      |Rn[8]                                      
+Rn[7]                                      |Rn[7]                                      
+Rn[6]                                      |Rn[6]                                      
+Rn[9]                                      |Rn[9]                                      
+Rn[4]                                      |Rn[4]                                      
+Rn[11]                                     |Rn[11]                                     
+Rn[2]                                      |Rn[2]                                      
+Rn[13]                                     |Rn[13]                                     
+Rn[0]                                      |Rn[0]                                      
+VGND                                       |VGND                                       
+Cn[14]                                     |Cn[14]                                     
+Cn[13]                                     |Cn[13]                                     
+Cn[12]                                     |Cn[12]                                     
+Cn[11]                                     |Cn[11]                                     
+Cn[10]                                     |Cn[10]                                     
+Cn[9]                                      |Cn[9]                                      
+Cn[8]                                      |Cn[8]                                      
+Cn[7]                                      |Cn[7]                                      
+Cn[6]                                      |Cn[6]                                      
+Cn[5]                                      |Cn[5]                                      
+Cn[4]                                      |Cn[4]                                      
+Cn[3]                                      |Cn[3]                                      
+Cn[2]                                      |Cn[2]                                      
+Cn[1]                                      |Cn[1]                                      
+Cn[0]                                      |Cn[0]                                      
+Vbias                                      |Vbias                                      
+Iout                                       |Iout                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes array255x and array255x are equivalent.
+
+Subcircuit summary:
+Circuit 1: thermo15                        |Circuit 2: thermo15                        
+-------------------------------------------|-------------------------------------------
+sky130_fd_sc_hd__nand2_4 (7)               |sky130_fd_sc_hd__nand2_4 (7)               
+sky130_fd_sc_hd__inv_1 (4)                 |sky130_fd_sc_hd__inv_1 (4)                 
+sky130_fd_sc_hd__nor2_4 (7)                |sky130_fd_sc_hd__nor2_4 (7)                
+sky130_fd_sc_hd__inv_2 (1)                 |sky130_fd_sc_hd__inv_2 (1)                 
+sky130_fd_sc_hd__inv_4 (1)                 |sky130_fd_sc_hd__inv_4 (1)                 
+sky130_fd_sc_hd__nand2_1 (4)               |sky130_fd_sc_hd__nand2_1 (4)               
+sky130_fd_sc_hd__nor2_1 (4)                |sky130_fd_sc_hd__nor2_1 (4)                
+Number of devices: 28                      |Number of devices: 28                      
+Number of nets: 34                         |Number of nets: 34                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: thermo15                        |Circuit 2: thermo15                        
+-------------------------------------------|-------------------------------------------
+d[0]                                       |d[0]                                       
+d[2]                                       |d[2]                                       
+Tn[4]                                      |Tn[4]                                      
+Tn[5]                                      |Tn[5]                                      
+Tn[6]                                      |Tn[6]                                      
+Tn[3]                                      |Tn[3]                                      
+Tn[0]                                      |Tn[0]                                      
+Tn[1]                                      |Tn[1]                                      
+Tn[2]                                      |Tn[2]                                      
+Tn[7]                                      |Tn[7]                                      
+Tn[12]                                     |Tn[12]                                     
+Tn[13]                                     |Tn[13]                                     
+Tn[14]                                     |Tn[14]                                     
+Tn[11]                                     |Tn[11]                                     
+Tn[8]                                      |Tn[8]                                      
+Tn[9]                                      |Tn[9]                                      
+Tn[10]                                     |Tn[10]                                     
+d[3]                                       |d[3]                                       
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+d[1]                                       |d[1]                                       
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes thermo15 and thermo15 are equivalent.
+Flattening unmatched subcell thermo15c in circuit csdac255 (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__cap_mim_m3_1_69N7SA in circuit csdac255 (0)(1 instance)
+
+Flattening instances of thermo15 in cell csdac255 (0) makes a better match
+Flattening instances of thermo15 in cell csdac255 (1) makes a better match
+Making another compare attempt.
+
+Subcircuit summary:
+Circuit 1: csdac255                        |Circuit 2: csdac255                        
+-------------------------------------------|-------------------------------------------
+sky130_fd_sc_hd__nand2_4 (14)              |sky130_fd_sc_hd__nand2_4 (14)              
+sky130_fd_sc_hd__inv_1 (8)                 |sky130_fd_sc_hd__inv_1 (8)                 
+sky130_fd_sc_hd__nor2_4 (14)               |sky130_fd_sc_hd__nor2_4 (14)               
+sky130_fd_sc_hd__inv_2 (2)                 |sky130_fd_sc_hd__inv_2 (2)                 
+sky130_fd_sc_hd__inv_4 (2)                 |sky130_fd_sc_hd__inv_4 (2)                 
+sky130_fd_sc_hd__nand2_1 (8)               |sky130_fd_sc_hd__nand2_1 (8)               
+sky130_fd_sc_hd__nor2_1 (8)                |sky130_fd_sc_hd__nor2_1 (8)                
+vbias050 (2)                               |vbias050 (2)                               
+array255x (1)                              |array255x (1)                              
+sky130_fd_pr__cap_mim_m3_1 (1)             |sky130_fd_pr__cap_mim_m3_1 (1)             
+Number of devices: 60                      |Number of devices: 60                      
+Number of nets: 71                         |Number of nets: 71                         
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Resolving symmetries by net name.
+Netlists match with 1 symmetry.
+
+Subcircuit pins:
+Circuit 1: csdac255                        |Circuit 2: csdac255                        
+-------------------------------------------|-------------------------------------------
+Vbias                                      |Vbias                                      
+data[5]                                    |data[5]                                    
+data[1]                                    |data[1]                                    
+VGND                                       |VGND                                       
+VPWR                                       |VPWR                                       
+Iout                                       |Iout                                       
+data[7]                                    |data[7]                                    
+data[3]                                    |data[3]                                    
+data[6]                                    |data[6]                                    
+data[2]                                    |data[2]                                    
+data[4]                                    |data[4]                                    
+data[0]                                    |data[0]                                    
+bias[2]                                    |bias[2]                                    
+bias[1]                                    |bias[1]                                    
+bias[0]                                    |bias[0]                                    
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes csdac255 and csdac255 are equivalent.
+
+Final result: Circuits match uniquely.
+.
